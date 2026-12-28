@@ -3,104 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio page built with semantic HTML and responsive CSS.">
-  <title>Alex Rivera | Personal Portfolio</title>
+  <title>Vinant Rathod | Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-content">
-      <a href="#top" class="logo">Alex Rivera</a>
-      <nav aria-label="Primary navigation">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Vinant Rathod</a>
+      <nav aria-label="Primary">
         <ul class="nav-list">
           <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-content">
-        <p class="eyebrow">Web Developer &amp; Designer</p>
-        <h1>Building clean, accessible experiences for the web.</h1>
-        <p class="hero-subtitle">
-          I focus on thoughtful interfaces, semantic markup, and responsive layouts that look great on every screen.
-        </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Get in Touch</a>
-          <a href="#projects" class="btn btn-secondary">View Work</a>
-        </div>
-      </div>
+  <main id="top" class="container">
+    <section id="about" class="card">
+      <h1>About Me</h1>
+      <p>
+        Hi, I'm Vinant Rathod, a web developer focused on building clean,
+        accessible, and responsive websites using semantic HTML and CSS.
+      </p>
+      <p>
+        I enjoy turning simple ideas into fast, easy-to-use web pages that
+        work smoothly across desktop, tablet, and mobile screens.
+      </p>
     </section>
 
-    <section id="about" class="section">
-      <div class="container">
-        <h2>About Me</h2>
-        <div class="about-grid">
-          <p>
-            Hi, I&rsquo;m Alex Rivera &mdash; a frontend developer passionate about turning ideas into fast, reliable, and user-friendly websites. I enjoy working with core web technologies like HTML and CSS to craft layouts that prioritize clarity and usability.
-          </p>
-          <p>
-            When I&rsquo;m not coding, I like exploring design systems, contributing to open-source documentation, and learning new ways to make the web more accessible for everyone.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section section-alt">
-      <div class="container">
-        <h2>Skills</h2>
-        <ul class="skills-list">
-          <li class="skill-card">Semantic HTML5</li>
-          <li class="skill-card">Modern CSS3 &amp; Flexbox</li>
-          <li class="skill-card">CSS Grid &amp; Media Queries</li>
-          <li class="skill-card">Responsive Web Design</li>
-          <li class="skill-card">Web Accessibility (a11y)</li>
-          <li class="skill-card">Git &amp; GitHub</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>Selected Projects</h2>
-        <div class="projects-grid">
-          <article class="project-card">
-            <h3>Responsive Landing Page</h3>
-            <p>A mobile-first product landing page styled with CSS Grid, custom properties, and clean typographic hierarchy.</p>
-            <span class="project-tag">HTML &bull; CSS</span>
-          </article>
-          <article class="project-card">
-            <h3>Developer Documentation Template</h3>
-            <p>A readable, accessible static docs layout featuring sticky navigation and structured semantic content.</p>
-            <span class="project-tag">HTML &bull; CSS</span>
-          </article>
-          <article class="project-card">
-            <h3>Minimal Blog Layout</h3>
-            <p>An editorial-style static blog page optimized for legibility across desktop, tablet, and mobile screens.</p>
-            <span class="project-tag">HTML &bull; CSS</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-alt">
-      <div class="container contact-content">
-        <h2>Contact</h2>
-        <p>Interested in collaborating or just want to say hello? Feel free to reach out via email.</p>
-        <a href="mailto:alex.rivera@example.com" class="contact-link">alex.rivera@example.com</a>
-      </div>
+    <section id="contact" class="card contact">
+      <h2>Contact</h2>
+      <p>Feel free to reach out for collaboration or questions.</p>
+      <a href="mailto:vinantrathod2@example.com" class="btn">Email Me</a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-content">
-      <p>&copy; 2026 Alex Rivera. All rights reserved.</p>
-      <a href="#top" class="back-to-top">Back to top</a>
+    <div class="container">
+      <p>&copy; 2026 Vinant Rathod. All rights reserved.</p>
     </div>
   </footer>
 </body>
